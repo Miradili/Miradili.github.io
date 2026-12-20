@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>隐私政策 · 柯译</title>
+  <meta name="description" content="柯译小程序隐私政策：收集什么、不收集什么、交给哪些第三方处理、保存多久、你怎么删除。" />
+  <link rel="icon" href="assets/logo.jpg" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="./">米尔阿迪力 <span class="brand-sub">Miradili</span></a>
+      <nav class="site-nav">
+        <a href="./">首页</a>
+        <a href="learn.html">柯语学习</a>
+        <a href="vip.html">会员</a>
+        <a href="index.html#docs">文档</a>
+        <a href="https://github.com/Miradili" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+
+    <main class="doc">
+      <p class="kicker">隐私</p>
+      <h1>柯译隐私政策</h1>
+      <p class="updated">更新日期：2026 年 12 月 · 适用于「柯译」微信小程序</p>
+
+      <p>我们尽量少收集：能留在你手机上的，就留在手机上。以下是「柯译」小程序具体怎么处理你的信息。</p>
+
+      <h2>一、我们处理哪些信息</h2>
+      <ul>
+        <li><strong>微信登录标识（openid）。</strong>用于识别你的账号、保存每日额度和会员状态，不做身份画像。</li>
+        <li><strong>你输入的文本。</strong>用于翻译。常用句命中内置语料时不用联网；未命中时，文本会发送给第三方 AI 服务（DeepSeek）生成译文。翻译历史保存在你的手机本地，可在「历史记录」里随时清除。</li>
+        <li><strong>语音。</strong>语音输入时，录音会发送给语音识别服务（腾讯云语音识别；柯语使用第三方柯语语音识别网关）转成文字。</li>
+        <li><strong>图片。</strong>拍照识别时，图片会上传到云存储，由腾讯云 OCR 识别其中的文字。</li>
+        <li><strong>朗读文本。</strong>你点朗读时，文本会发送给语音合成服务生成本次音频。</li>
+        <li><strong>内容安全。</strong>为遵守平台要求，输入文本会提交给微信内容安全接口（msgSecCheck）做检查。</li>
+        <li><strong>相机、相册、麦克风权限。</strong>只有你主动使用拍照识字或语音输入时才会申请，只用于完成该次识别；不用时不会申请，也不会在后台采集。</li>
+        <li><strong>订单与会员。</strong>开通会员时记录订单号、支付金额、时间、会员到期时间和剩余次数，用于开通、续费、退款与对账。支付本身由微信支付（或 iOS 的 App Store）完成，我们不保存你的银行卡信息。</li>
+        <li><strong>用量统计。</strong>按天记录功能调用次数（不保存原文内容），用于控制成本、改进产品。</li>
+      </ul>
+
+      <h2>二、我们不会做的事</h2>
+      <ul>
+        <li>不会出售你的信息，也不会向无关第三方提供。</li>
+        <li>不收集通讯录、位置、身份证号。</li>
+        <li>不读取与你使用本小程序无关的文件。</li>
+      </ul>
+
+      <h2>三、第三方服务</h2>
+      <ol>
+        <li><strong>微信云开发（腾讯云）</strong>：数据存储与云函数运行。</li>
+        <li><strong>DeepSeek</strong>：云端翻译与柯语问答的大模型服务。</li>
+        <li><strong>腾讯云语音识别 / 腾讯云 OCR</strong>：语音转文字、图片识字。</li>
+        <li><strong>Mozia 语音网关</strong>：柯语语音识别与合成。</li>
+        <li><strong>Edge TTS</strong>：备用语音合成。</li>
+        <li><strong>微信内容安全接口</strong>：违规内容检测。</li>
+      </ol>
+      <p>以上第三方仅按本政策所述目的处理数据，其处理行为还受各自隐私政策约束。第三方清单如因业务调整发生变化，我们会同步更新本页。</p>
+
+      <h2>四、保存多久</h2>
+      <ul>
+        <li>翻译历史：只存在你的手机里，随时可删。</li>
+        <li>用量记录：保留 30 天；运营统计日志：保留 90 天。</li>
+        <li>订单与会员记录：在服务期间及法律要求的期限内保留。</li>
+        <li>语音、图片：处理完即丢弃，不长期保存。</li>
+        <li>为了速度，相同内容的翻译结果、朗读音频会做缓存；缓存不用于其他用途。</li>
+      </ul>
+
+      <h2>五、你的权利</h2>
+      <p>你可以联系客服查询、更正或删除你的会员与订单信息，也可以撤回授权。删除小程序即可清除本机数据。</p>
+
+      <h2>六、未成年人</h2>
+      <p>未满 14 周岁的用户请在监护人同意下使用；涉及支付的操作请由监护人完成。</p>
+
+      <h2>七、变更与联系</h2>
+      <p>本政策可能随功能更新调整，更新后的版本会发布在本页和小程序内。如有疑问，请通过小程序内「客服」联系我们，或在 <a href="https://github.com/Miradili/Miradili.github.io/issues" target="_blank" rel="noopener">GitHub Issues</a> 留言。</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 米尔阿迪力 · 柯译</p>
+    </footer>
+  </div>
+</body>
+</html>

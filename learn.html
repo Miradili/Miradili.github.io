@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>柯语学习 · 米尔阿迪力</title>
+  <meta name="description" content="柯语学习资料：200 句场景会话、常用句、主题词汇与谚语，中柯对照，可直接查询和复制。" />
+  <link rel="icon" href="assets/logo.jpg" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="./">米尔阿迪力 <span class="brand-sub">Miradili</span></a>
+      <nav class="site-nav">
+        <a href="./">首页</a>
+        <a href="learn.html" class="active">柯语学习</a>
+        <a href="vip.html">会员</a>
+        <a href="index.html#docs">文档</a>
+        <a href="https://github.com/Miradili" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="learn-head">
+        <h1>柯语学习</h1>
+        <p>这里开放的是<strong>精选示例</strong>：44 句常用句 + 4 个话题各 8 句。完整的 200 句场景会话、词汇与谚语在「柯译」小程序内。点「复制」可把中文和柯文一起带走。</p>
+      </section>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="topics" role="tab">场景会话（示例）</button>
+        <button class="tab" data-tab="starters" role="tab">常用句</button>
+      </div>
+
+      <div class="learn-tools">
+        <input id="search" class="search" type="search" placeholder="搜索中文或柯文…" autocomplete="off" />
+        <span id="count" class="count"></span>
+      </div>
+
+      <div id="chips" class="chips"></div>
+      <div id="content"></div>
+
+      <noscript><p class="empty">本页需要启用 JavaScript 才能显示学习内容。</p></noscript>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 米尔阿迪力 · 柯译</p>
+      <p>内容来源：《柯尔克孜语366句会话句》等公开出版资料，仅供学习参考。完整内容在「柯译」小程序内。</p>
+    </footer>
+  </div>
+
+  <script src="assets/learn-data.js"></script>
+  <script src="assets/learn.js"></script>
+</body>
+</html>
